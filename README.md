@@ -1,6 +1,6 @@
 # Phillip Altidor
 
-**Full Stack Developer | Python, PHP, SQL, AWS**
+**Software Developer | Application Development, Database Architecture & Business Systems | Python, PHP, SQL, PostgreSQL, MySQL, AWS**
 
 I build complete web applications, from the database up. I recently finished my B.S. in Management Information Systems at SUNY Old Westbury and I'm looking for entry level software engineering, backend, or application development roles in New York or remote. Open to relocation.
 
